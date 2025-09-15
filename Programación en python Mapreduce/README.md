@@ -1,3 +1,12 @@
+
+# Programación en python Mapreduce
+
+Este proyecto muestra cómo implementar el paradigma MapReduce en Python para procesar y analizar grandes volúmenes de datos de manera distribuida.
+
+## ¿Cómo funciona?
+
+El script principal divide el procesamiento de datos en dos fases: mapeo (transformación) y reducción (agregación). Puedes modificar las funciones de map y reduce para adaptarlas a distintos problemas de análisis de datos.
+
 # Configuración en MacOS y Linux
 
 Ejecute los siguientes comandos en el terminal:
