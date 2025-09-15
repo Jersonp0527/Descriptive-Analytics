@@ -13,7 +13,7 @@ Cada carpeta corresponde a un tema o práctica específica. Dentro de cada una e
 
 - [`Hola mundo`](./Hola%20mundo/README.md): Ejemplo básico de "Hola Mundo" en Python.
 - [`Python csv2json`](./Python%20csv2json/README.md): Conversión de archivos CSV a JSON.
-- [`Dados sinteticos con Faker`](./Dados%20sinteticos%20con%20Faker/README.md): Generación de datos sintéticos con la librería Faker.
+- [`Datos sinteticos con Faker`](./Datos%20sinteticos%20con%20Faker/README.md): Generación de datos sintéticos con la librería Faker.
 - [`Tokenizacion de texto`](./Tokenizacion%20de%20texto/README.md): Técnicas de tokenización de texto.
 - [`Limpieza de texto Fingerprint`](./Limpieza%20de%20texto%20Fingerprint/README.md): Normalización y limpieza de texto con técnicas de fingerprinting.
 - [`Limpieza de datos Ngrams`](./Limpieza%20de%20datos%20Ngrams/README.md): Limpieza y procesamiento de datos usando n-gramas.
